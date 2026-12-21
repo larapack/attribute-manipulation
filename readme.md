@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> It was the foundation for `attribute-encryption` and `attribute-hashing`, which Laravel now covers with the built-in [`encrypted` and `hashed` casts](https://laravel.com/docs/eloquent-mutators#attribute-casting). The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 # attribute-manipulation
 Allows multiple traits to manipulate with the attributes of an Eloquent Model.
 
